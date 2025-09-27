@@ -1,0 +1,65 @@
+/* Глобальный фон и сброс отступов страницы */
+html, body, #root {
+  margin: 0;
+  background: #0a0a0a; /* соответствует bg-neutral-950 */
+  color: #fff;         /* опционально, можно убрать */
+}
+
+/* Сбрасываем шаблонные ограничения #root */
+#root {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;          /* было 2rem — убрано, чтобы не было белой полосы */
+  text-align: initial; /* раньше было center, чтобы не центрировать всё подряд */
+  background: transparent;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Доступный скрытый текст */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  overflow: hidden;
+}

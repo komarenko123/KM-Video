@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport обновлён: добавлен viewport-fit=cover -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>KM-Video — Ипотека онлайн без лишних документов | Краснодарский край</title>
+
+    <meta
+      name="description"
+      content="Ипотека онлайн в Краснодарском крае: подбор банка и программы, подготовка документов, одобрение и сопровождение сделки. Бесплатная консультация."
+    />
+    <meta name="author" content="KM-Video" />
+
+    <!-- Canonical + hreflang будут рендериться динамически через SEO.tsx -->
+    <link rel="preconnect" href="https://mc.yandex.ru">
+    <link rel="dns-prefetch" href="//mc.yandex.ru">
+
+    <!-- PWA / Android -->
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#36D399">
+
+    <!-- Icons -->
+    <!-- Favicon (минимальные размеры, которые ищут роботы) -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120x120.png">
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <!-- iOS -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <!-- Windows -->
+    <meta name="msapplication-TileColor" content="#0a0a0a">
+
+    <!-- Open Graph мета теги будут рендериться динамически через SEO.tsx -->
+
+    <!-- Twitter мета теги будут рендериться динамически через SEO.tsx -->
+
+    <!-- Preload critical resources for LCP optimization -->
+    <!-- Hero images will be loaded dynamically by React components -->
+    
+    <!-- DNS prefetch for external resources -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    
+    <!-- Preload critical CSS -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap&subset=cyrillic" onload="this.onload=null;this.rel='stylesheet'" />
+    
+    <!-- Preload critical JS chunks - будут добавлены автоматически Vite -->
+    
+    <!-- Preload secondary images -->
+    <!-- Images will be loaded dynamically by React components -->
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Yandex verification -->
+    <meta name="yandex-verification" content="1ab22bfd041a5a73" />
+    
+    <!-- Yandex-specific optimizations for LCP -->
+    <meta name="yandex" content="index, follow" />
+    <meta name="format-detection" content="telephone=no" />
+    
+    <!-- Critical resource hints for Yandex -->
+    <link rel="preconnect" href="https://mc.yandex.ru" crossorigin />
+
+    <!-- Гео-подсказки -->
+    <meta name="geo.region" content="RU-KDA" />
+    <meta name="geo.placename" content="Краснодарский край" />
+    <meta name="geo.position" content="45.03547;38.975313" />
+    <meta name="ICBM" content="45.03547, 38.975313" />
+
+    <!-- Guardrails CSS: убираем горизонтальный скролл и делаем медиа адаптивными -->
+    <style id="mobile-guardrails">
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;         /* запрет горизонтальной прокрутки */
+        -webkit-text-size-adjust: 100%;
+      }
+      #root {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;           /* предотвращает «выпирание» внутренних блоков */
+      }
+      img, video, svg, canvas {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+    </style>
+
+    <!-- JSON-LD: Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "KM-Video",
+        "url": "https://km-video.ru/",
+        "logo": "https://km-video.ru/logo.png",
+        "image": "https://km-video.ru/og-image.jpg",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+7-988-461-77-66",
+          "contactType": "customer service",
+          "email": "ipotekago@mail.ru",
+          "availableLanguage": "Russian"
+        }
+      }
+    </script>
+
+    <!-- JSON-LD: WebSite -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "KM-Video",
+        "url": "https://km-video.ru/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://km-video.ru/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
+    <!-- JSON-LD: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Сколько стоит консультация?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Первичная консультация — бесплатно."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Можно ли оформить ипотеку онлайн?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да, мы сопровождаем процесс полностью онлайн, личные визиты не обязательны."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Какие документы нужны для ипотеки?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Минимальный пакет: паспорт, справка о доходах, документы на недвижимость. Полный список предоставим на консультации."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Сколько времени занимает одобрение ипотеки?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Обычно 3-5 рабочих дней при полном пакете документов. Мы ускоряем процесс благодаря партнерству с банками."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Работаете ли вы с плохой кредитной историей?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да, помогаем найти банки, которые одобряют ипотеку даже с проблемной кредитной историей."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- ===== Yandex.Metrika counter (ID 103946783) ===== -->
+    <script type="text/javascript">
+      (function (m, e, t, r, i, k, a) {
+        m[i] =
+          m[i] ||
+          function () {
+            (m[i].a = m[i].a || []).push(arguments);
+          };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) {
+          if (document.scripts[j].src === r) {
+            return;
+          }
+        }
+        k = e.createElement(t), (a = e.getElementsByTagName(t)[0]), (k.async = 1), (k.src = r), a.parentNode.insertBefore(k, a);
+      })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=103946783", "ym");
+
+      ym(103946783, "init", {
+        ssr: true,
+        webvisor: true,
+        clickmap: true,
+        ecommerce: "dataLayer",
+        accurateTrackBounce: true,
+        trackLinks: true
+      });
+    </script>
+    <!-- SPA hit tracking -->
+    <script>
+      (function () {
+        var counter = 103946783;
+        function sendHit() {
+          try {
+            if (typeof ym === "function") {
+              ym(counter, "hit", location.href, { title: document.title, referer: document.referrer });
+            }
+          } catch (e) {}
+        }
+        window.addEventListener("hashchange", sendHit);
+        window.addEventListener("popstate", sendHit);
+        (function (pushState, replaceState) {
+          history.pushState = function () {
+            var ret = pushState.apply(this, arguments);
+            sendHit();
+            return ret;
+          };
+          history.replaceState = function () {
+            var ret = replaceState.apply(this, arguments);
+            sendHit();
+            return ret;
+          };
+        })(history.pushState, history.replaceState);
+      })();
+    </script>
+    <!-- ===== /Yandex.Metrika counter ===== -->
+    <script type="module" crossorigin src="./assets/index-BTwLQuwT.js"></script>
+  </head>
+
+  <body>
+    <!-- Metrika noscript pixel -->
+    <noscript>
+      <div><img src="https://mc.yandex.ru/watch/103946783" style="position:absolute; left:-9999px;" alt=""></div>
+    </noscript>
+
+    <div id="root"></div>
+
+    <noscript>
+      <div style="padding: 20px; text-align: center; background: #f5f5f5;">
+        <p>Для полноценной работы сайта включите JavaScript в настройках браузера.</p>
+        <p>KM-Video — профессиональный ипотечный брокер в Краснодарском крае и Адыгее. Помогаем получить одобрение ипотеки с минимальными документами. Бесплатные консультации специалистов.</p>
+        <p>Телефон: <a href="tel:+79884617766" style="color: #007bff;">+7 (988) 461-77-66</a></p>
+        <p>Email: <a href="mailto:ipotekago@mail.ru" style="color: #007bff;">ipotekago@mail.ru</a></p>
+      </div>
+    </noscript>
+  </body>
+</html>
